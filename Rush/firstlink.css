@@ -1,0 +1,136 @@
+body,html{
+    height: 100%;
+    margin: 0;
+}
+
+.parallax{
+    background-image: url(https://assets.elanco.com/8e0bf1c2-1ae4-001f-9257-f2be3c683fb1/fca42f04-2474-4302-a238-990c8aebfe8c/Siamese_cat_1110x740.jpg);
+    height: 210px;
+
+
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover ;
+    
+
+}
+
+
+
+.parallax2{
+    background-image: url(https://images.unsplash.com/photo-1568309386325-ef86f13ac533?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2lhbWVzZSUyMGNhdHxlbnwwfHwwfHx8MA%3D%3D);
+    height: 100%;
+
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parallaxfont{
+    font-size: 40px;
+    color: white;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.parallax3{
+    background-image: url(https://images7.alphacoders.com/680/thumb-1920-680396.jpg);
+    height: 100%;
+
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parallax4{
+    background-image: url(https://wallpapercave.com/wp/wp7623426.jpg);
+    height: 100%;
+
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+@font-face {
+    font-family:  "BOLDITA";
+    src: url("https://db.onlinewebfonts.com/c/5d6ba84d2825d75b7d99bc4f79645ef4?family=BOLDITA");
+}
+
+@font-face {
+    font-family:  "Leadville W00 Regular";;
+    src: url("https://db.onlinewebfonts.com/c/9292cc35e4f1fd3bee22274764613e63?family=Leadville+W00+Regular");
+}
+
+.profile{
+    margin:auto;
+    box-shadow: 0 20px 18px 8px rgba(0,0,0,0.2);
+    background-color: white;
+    max-width: 500px;
+    text-align: center;
+    font-size: larger;
+
+}
+
+.blackbox{
+    height:300px;
+    background-color:black;
+    text-align:center;
+    font-size: 40px;
+    color: white;
+    justify-content: center;
+}
+
+.blackbox p {
+    margin: 0;
+}
+
+p{
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .parallax {
+        background-attachment: scroll;
+    }
+
+    .parallax h1 {
+        font-size: 32px;
+        padding: 15px 30px;
+    }
+
+    .content {
+        padding: 50px 20px;
+    }
+}
+
+
+/* ----------------- */
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: black;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+li{
+    display: inline;
+}
+
+li a{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+li a:hover{
+    background: rgb(76, 76, 76);
+}

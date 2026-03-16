@@ -1,0 +1,102 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.bgmeow{
+    background-image: url(https://wallpapercave.com/wp/wp5842400.jpg);
+    min-height: 100vh;
+
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    position: relative;
+
+}
+
+@font-face {
+    font-family:  "Domaine Sans Fine Regular Regular";
+    src: url("https://db.onlinewebfonts.com/c/02b0cfe9a43c6fc48f54c9bf6f59dbfb?family=Domaine+Sans+Fine+Regular+Regular");
+}
+
+@font-face {
+    font-family: "Gobold";
+    src: url("https://db.onlinewebfonts.com/c/480ddcdbf6e34bde73dfaed605fafcb3?family=Gobold");
+}
+
+.bgmeow::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 0;
+
+}
+
+.bgmeow *{
+    position: relative;
+    z-index: 1;
+}
+
+h1{
+    font-size: 200px;
+    padding-left: 5%;
+}
+
+p{
+    text-indent: 50px;
+    color: white;
+    opacity: 50%;
+    font-size: 55px;
+    position: absolute;
+    font-family: "Gobold";
+}
+
+p.small {
+  line-height: 0.95;
+}
+
+.butt{
+    border: none;
+    outline: 0;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    font-size: 40px;
+    width: 10%;
+    padding-left: 5%;
+}
+
+a{
+    text-decoration: none;
+    font-size: 40px;
+    color: white;
+}
+
+button:hover , a:hover {
+    opacity: 0.7;
+}
+
+p.large{
+    opacity: 90%;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width: 768px) {
+    .parallax {
+        background-attachment: scroll;
+    }
+
+    .parallax h1 {
+        font-size: 32px;
+        padding: 15px 30px;
+    }
+
+    .content {
+        padding: 50px 20px;
+    }
+}

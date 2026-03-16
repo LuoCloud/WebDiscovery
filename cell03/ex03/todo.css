@@ -1,0 +1,38 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: rgb(189, 201, 255);
+}
+
+#todolist{
+    width: 20%;
+    margin: 20px auto;
+}
+
+#todolist div{
+    border: 2px solid black;
+    position: relative;
+    padding-right: 25px; 
+    padding: 20px;
+    margin: 5px 0;
+    cursor: pointer;
+    background-color: rgb(105, 161, 209);
+    color: white;
+    box-shadow: 5px 10px
+}
+
+#todolist div:hover{
+    opacity: 75%;
+}
+
+.closeBtn {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: red;
+    cursor: pointer;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}

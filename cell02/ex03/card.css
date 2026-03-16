@@ -1,0 +1,48 @@
+.card{
+    margin:auto;
+    box-shadow: 0 10px 8px 0 rgba(0,0,0,0.2);
+    max-width: 400px;
+    text-align: center;
+    font-size: larger;
+
+}
+/* 
+table.td.th.tr{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} */
+
+.butt{
+    border: none;
+    outline: none;
+    display: inline-block;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    /* width: 100%; */
+    cursor: pointer;
+    padding: 10px;
+    width:100%;
+    
+}
+
+.descrip{
+    font-size: 20px;
+    color: gray;
+}
+
+a{
+  text-decoration: none;
+  font-size: 22px;
+  color: black;
+}
+
+.butt:hover,a:hover{
+    opacity: 0.8;
+}
+
+.img{
+    width:20px;
+    height: 20px;
+}

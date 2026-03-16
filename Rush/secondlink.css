@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.parallax {
+    height: 100vh;              
+    background-attachment: fixed; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.img1 {
+    background-image: url('https://scitechdaily.com/images/Black-Cat-Looking-Down.jpg');
+}
+
+.img2 {
+    background-image: url('https://images.unsplash.com/photo-1749179040869-6becc9963bb8?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8.jpg');
+}
+
+.img3 {
+    background-image: url('https://thumbs.dreamstime.com/b/cat-trash-can-28936267.jpg'); 
+}
+
+.img4 {
+    background-image: url('https://i.ytimg.com/vi/F4xarq5eUIs/hq720.jpg'); 
+}
+
+.img5 {
+    background-image: url('https://thumbs.dreamstime.com/b/black-cat-retro-phone-white-lying-looking-camera-vintage-telephone-isolated-background-132006243.jpg'); 
+}
+
+.parallax h1 {
+    color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    font-size: 48px;
+}
+
+
+.content {
+    background-color: black;    
+    color: white;              
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+
+.footer {
+    background-color: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);  
+    max-width: 300px;       
+    margin: auto;            
+    text-align: center;      
+    font-family: arial;
+    color: black;   
+    
+.title {
+    color: grey;             
+    font-size: 18px;         
+}
+}
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: black;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+li{
+    display: inline;
+}
+
+li a{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+li a:hover{
+    background: grey;
+}
